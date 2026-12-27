@@ -1,0 +1,4 @@
+Method        Time (s)   Speedup   Peak MB  Agrees
+Loops           59.677       1.0         -       -
+Broadcast        5.002      11.9       704    True
+Expansion        0.147     406.7        96    True
